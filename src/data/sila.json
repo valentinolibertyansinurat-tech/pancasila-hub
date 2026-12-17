@@ -1,0 +1,77 @@
+[
+  {
+    "no": 1,
+    "nama": "Ketuhanan Yang Maha Esa",
+    "warna": "#b7791f",
+    "lambang": "Bintang",
+    "kat": "Individu",
+    "ringkas": "Bangsa Indonesia menjunjung keyakinan kepada Tuhan dan hidup rukun dalam keberagaman agama dan kepercayaan.",
+    "makna": "Sila pertama mengakui keyakinan kepada Tuhan Yang Maha Esa sebagai dasar kehidupan berbangsa, serta menjamin kebebasan tiap penduduk memeluk agama dan beribadat menurut keyakinannya (UUD 1945 Pasal 29).",
+    "butir": [
+      "Menghormati pemeluk agama dan kepercayaan lain",
+      "Tidak memaksakan keyakinan kepada orang lain",
+      "Saling bekerja sama antarumat beragama dalam kehidupan sosial"
+    ],
+    "contoh": "Mahasiswa membantu temannya yang sedang beribadah dengan menyesuaikan jadwal kerja kelompok."
+  },
+  {
+    "no": 2,
+    "nama": "Kemanusiaan yang adil dan beradab",
+    "warna": "#c53030",
+    "lambang": "Rantai",
+    "kat": "Individu",
+    "ringkas": "Memperlakukan setiap manusia secara setara, adil, dan beradab tanpa membeda-bedakan.",
+    "makna": "Sila kedua menempatkan manusia pada martabat yang sama. Setiap orang berhak diperlakukan adil dan beradab, tanpa memandang suku, agama, atau status sosial.",
+    "butir": [
+      "Mengakui persamaan derajat, hak, dan kewajiban setiap manusia",
+      "Mengembangkan sikap saling mencintai dan tenggang rasa",
+      "Menolak perundungan dan perlakuan sewenang-wenang"
+    ],
+    "contoh": "Siswa membela temannya yang diejek dan melaporkan perundungan kepada guru."
+  },
+  {
+    "no": 3,
+    "nama": "Persatuan Indonesia",
+    "warna": "#2f855a",
+    "lambang": "Pohon beringin",
+    "kat": "Masyarakat",
+    "ringkas": "Menempatkan persatuan dan kepentingan bangsa di atas golongan, dengan semangat Bhinneka Tunggal Ika.",
+    "makna": "Sila ketiga menegaskan persatuan bangsa yang majemuk. Perbedaan suku, budaya, dan bahasa dipandang sebagai kekayaan, bukan alasan perpecahan.",
+    "butir": [
+      "Menempatkan kepentingan bangsa di atas kepentingan pribadi atau golongan",
+      "Mencintai tanah air dan bangga sebagai bangsa Indonesia",
+      "Menjaga persatuan dalam keberagaman"
+    ],
+    "contoh": "Panitia acara kampus melibatkan mahasiswa dari berbagai daerah dan latar belakang."
+  },
+  {
+    "no": 4,
+    "nama": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+    "warna": "#4a5568",
+    "lambang": "Kepala banteng",
+    "kat": "Negara",
+    "ringkas": "Keputusan bersama diambil lewat musyawarah dengan pikiran jernih dan tanggung jawab.",
+    "makna": "Sila keempat mengutamakan musyawarah untuk mencapai mufakat. Kedaulatan ada pada rakyat dan dijalankan dengan hikmat kebijaksanaan.",
+    "butir": [
+      "Mengutamakan musyawarah dalam mengambil keputusan bersama",
+      "Menghormati dan menjalankan hasil keputusan musyawarah",
+      "Memberi kesempatan setiap orang menyampaikan pendapat"
+    ],
+    "contoh": "Pengurus organisasi mahasiswa memilih program kerja lewat rapat yang mendengar semua anggota."
+  },
+  {
+    "no": 5,
+    "nama": "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "warna": "#b7791f",
+    "lambang": "Padi dan kapas",
+    "kat": "Negara",
+    "ringkas": "Mewujudkan kesejahteraan dan perlakuan yang adil bagi seluruh rakyat, termasuk pangan dan sandang yang layak.",
+    "makna": "Sila kelima menghendaki keadilan dalam bidang sosial dan ekonomi bagi semua rakyat. Padi dan kapas melambangkan kebutuhan pokok, yaitu pangan dan sandang.",
+    "butir": [
+      "Bersikap adil dan menghargai hak orang lain",
+      "Bekerja keras dan tidak bergaya hidup boros",
+      "Menyeimbangkan hak dan kewajiban"
+    ],
+    "contoh": "Pelaku UMKM membayar upah pekerja secara layak dan tepat waktu."
+  }
+]
